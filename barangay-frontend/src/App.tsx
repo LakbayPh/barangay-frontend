@@ -2,6 +2,7 @@ import { Redirect, Route } from 'react-router-dom';
 import { IonApp, IonRouterOutlet, setupIonicReact } from '@ionic/react';
 import { IonReactRouter } from '@ionic/react-router';
 import LoginPage from './pages/Login/LoginPage';
+import DashboardPage from './pages/Dashboard/DashboardPage';
 
 /* Core CSS required for Ionic components to work properly */
 import '@ionic/react/css/core.css';
@@ -35,8 +36,11 @@ const App: React.FC = () => (
         <Route exact path="/login">
           <LoginPage />
         </Route>
+        <Route exact path="/dashboard">
+          <DashboardPage />
+        </Route>
         <Route exact path="/">
-          <Redirect to="/login" /> 
+          <Redirect to="/login" />
         </Route>
       </IonRouterOutlet>
     </IonReactRouter>
