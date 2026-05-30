@@ -1,0 +1,369 @@
+/* ─── Content ────────────────────────────────── */
+.login-content {
+  --background: transparent;
+}
+
+.login-content::part(scroll) {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+/* ─── Background ─────────────────────────────── */
+.login-bg {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(155deg, #0f1f4b 0%, #1a3a6b 45%, #163060 100%);
+  z-index: 0;
+  overflow: hidden;
+}
+.bg-shape {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(60px);
+  opacity: 0.18;
+}
+.bg-shape-1 {
+  width: 340px;
+  height: 340px;
+  background: #3b82f6;
+  top: -100px;
+  right: -80px;
+}
+.bg-shape-2 {
+  width: 260px;
+  height: 260px;
+  background: #14b8a6;
+  bottom: 60px;
+  left: -80px;
+}
+.bg-pattern {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.04) 1px,
+    transparent 1px
+  );
+  background-size: 28px 28px;
+}
+
+/* ─── Wrapper ────────────────────────────────── */
+.login-wrapper {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 48px 20px 40px;
+  min-height: 100%;
+  box-sizing: border-box;
+}
+
+/* ─── Header ─────────────────────────────────── */
+.login-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 24px;
+  animation: fadeSlideDown 0.6s ease both;
+}
+.logo-ring {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  border: 2px solid rgba(250, 204, 21, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 0 6px rgba(250, 204, 21, 0.08),
+    0 8px 32px rgba(0, 0, 0, 0.3);
+  flex-shrink: 0;
+}
+.login-brand {
+  text-align: center;
+}
+.brand-name {
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  color: #ffffff;
+  margin: 0;
+  line-height: 1.2;
+}
+.brand-sub {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.6);
+  margin: 2px 0 0;
+  letter-spacing: 0.04em;
+}
+.login-title-text {
+  font-size: 11px;
+  color: #facc15;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin: 0;
+  background: rgba(250, 204, 21, 0.12);
+  padding: 3px 12px;
+  border-radius: 20px;
+  border: 1px solid rgba(250, 204, 21, 0.25);
+}
+
+/* ─── Card ───────────────────────────────────── */
+.login-card {
+  width: 100%;
+  max-width: 400px;
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 24px 20px 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35),
+    0 4px 16px rgba(0, 0, 0, 0.15);
+  animation: fadeSlideUp 0.65s 0.1s ease both;
+  box-sizing: border-box;
+}
+.card-heading {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f1f4b;
+  margin: 0 0 4px;
+}
+.card-subheading {
+  font-size: 12px;
+  color: #64748b;
+  margin: 0 0 20px;
+}
+
+/* ─── Input ──────────────────────────────────── */
+.input-group {
+  margin-bottom: 14px;
+}
+.input-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 5px;
+}
+.input-wrapper {
+  display: flex;
+  align-items: center;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 12px;
+  background: #f8fafc;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  overflow: hidden;
+  min-height: 48px;
+}
+.input-wrapper:focus-within {
+  border-color: #1e4db7;
+  box-shadow: 0 0 0 3px rgba(30, 77, 183, 0.12);
+  background: #fff;
+}
+.input-icon {
+  font-size: 18px;
+  color: #94a3b8;
+  padding: 0 10px 0 14px;
+  flex-shrink: 0;
+}
+.input-wrapper:focus-within .input-icon {
+  color: #1e4db7;
+}
+.custom-input {
+  flex: 1;
+  --padding-start: 0;
+  --padding-end: 12px;
+  --padding-top: 10px;
+  --padding-bottom: 10px;
+  --background: transparent;
+  --color: #0f172a;
+  --placeholder-color: #94a3b8;
+  font-size: 14px;
+  min-height: 48px;
+}
+.toggle-password {
+  background: none;
+  border: none;
+  padding: 0 14px;
+  cursor: pointer;
+  color: #94a3b8;
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+  transition: color 0.2s;
+  min-height: 48px;
+}
+.toggle-password:hover {
+  color: #1e4db7;
+}
+
+/* ─── Options ────────────────────────────────── */
+.login-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+.remember-me {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+.remember-me ion-label {
+  font-size: 13px;
+  color: #475569;
+}
+.forgot-link {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1e4db7;
+  text-decoration: none;
+  /* larger tap target for mobile */
+  padding: 8px 0 8px 12px;
+}
+
+/* ─── Buttons ────────────────────────────────── */
+.login-btn {
+  --background: linear-gradient(135deg, #1e4db7 0%, #1a3a6b 100%);
+  --background-activated: #163060;
+  --border-radius: 12px;
+  --box-shadow: 0 4px 16px rgba(30, 77, 183, 0.4);
+  --color: #ffffff;
+  --padding-top: 0;
+  --padding-bottom: 0;
+  font-size: 15px;
+  font-weight: 700;
+  margin: 0 0 14px;
+  height: 50px;
+}
+.register-btn {
+  --border-color: #1e4db7;
+  --color: #1e4db7;
+  --border-radius: 12px;
+  --background: transparent;
+  --padding-top: 0;
+  --padding-bottom: 0;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+  height: 48px;
+}
+
+/* ─── Divider ────────────────────────────────── */
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.divider-line {
+  flex: 1;
+  height: 1px;
+  background: #e2e8f0;
+}
+.divider-text {
+  font-size: 12px;
+  color: #94a3b8;
+  font-weight: 500;
+}
+
+/* ─── Footer ─────────────────────────────────── */
+.login-footer {
+  margin-top: 20px;
+  text-align: center;
+  animation: fadeSlideUp 0.7s 0.25s ease both;
+  padding-bottom: 8px;
+}
+.login-footer p {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.5);
+  margin: 0 0 4px;
+}
+.footer-phone {
+  font-size: 13px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+}
+.footer-phone:hover {
+  color: #facc15;
+}
+
+/* ─── Animations ─────────────────────────────── */
+@keyframes fadeSlideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ─── Safe area (notch/home bar) ─────────────── */
+@supports (padding-bottom: env(safe-area-inset-bottom)) {
+  .login-wrapper {
+    padding-top: calc(48px + env(safe-area-inset-top));
+    padding-bottom: calc(40px + env(safe-area-inset-bottom));
+  }
+}
+
+/* ─── Small phones (SE, Galaxy A series) ─────── */
+@media (max-height: 700px) {
+  .login-header {
+    gap: 6px;
+    margin-bottom: 16px;
+  }
+  .logo-ring {
+    width: 60px;
+    height: 60px;
+  }
+  .logo-ring svg {
+    width: 44px;
+    height: 44px;
+  }
+  .login-card {
+    padding: 20px 18px 18px;
+  }
+  .card-heading {
+    font-size: 18px;
+  }
+  .input-group {
+    margin-bottom: 10px;
+  }
+  .login-btn {
+    height: 46px;
+    margin-bottom: 10px;
+  }
+  .register-btn {
+    height: 44px;
+  }
+  .login-options {
+    margin-bottom: 12px;
+  }
+}
+
+/* ─── Very small phones (320px width) ────────── */
+@media (max-width: 360px) {
+  .login-wrapper {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+  .brand-name {
+    font-size: 12px;
+  }
+}
